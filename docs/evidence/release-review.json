@@ -1,0 +1,145 @@
+{
+    "experiment_id":  1438,
+    "native_as_of":  "2026-11-27T17:52:05.840826Z",
+    "recommendation":  "Retain Lexical V1",
+    "rollout_win_probability":  0.95,
+    "p95_ranking_ms":  {
+                           "lexical_v1":  7.897134999999996,
+                           "hybrid_v2":  9.094184999999984
+                       },
+    "guardrails":  [
+                       {
+                           "name":  "Irrelevant first results",
+                           "passed":  true,
+                           "observed":  0.0021316044486179853,
+                           "unit":  "pp"
+                       },
+                       {
+                           "name":  "p95 ranking latency",
+                           "passed":  true,
+                           "observed":  1.1970499999999875,
+                           "unit":  "ms"
+                       }
+                   ],
+    "cohorts":  [
+                    {
+                        "name":  "Accessory",
+                        "lexical_n":  130,
+                        "hybrid_n":  140,
+                        "lexical_top3":  0.9230769230769231,
+                        "hybrid_top3":  0.8785714285714286,
+                        "interval":  [
+                                         -0.11764642372206151,
+                                         0.02913735027070613
+                                     ],
+                        "status":  "Uncertain"
+                    },
+                    {
+                        "name":  "Brand-specific",
+                        "lexical_n":  2161,
+                        "hybrid_n":  2203,
+                        "lexical_top3":  0.8847755668671912,
+                        "hybrid_top3":  0.88515660463005,
+                        "interval":  [
+                                         -0.01857033594362116,
+                                         0.019360403565847797
+                                     ],
+                        "status":  "Uncertain"
+                    },
+                    {
+                        "name":  "Exact phrase",
+                        "lexical_n":  0,
+                        "hybrid_n":  1,
+                        "lexical_top3":  null,
+                        "hybrid_top3":  1.0,
+                        "interval":  null,
+                        "status":  "Low sample"
+                    },
+                    {
+                        "name":  "Long-tail descriptive",
+                        "lexical_n":  102,
+                        "hybrid_n":  112,
+                        "lexical_top3":  0.8823529411764706,
+                        "hybrid_top3":  0.8660714285714286,
+                        "interval":  [
+                                         -0.10617961534840273,
+                                         0.07594741808454454
+                                     ],
+                        "status":  "Uncertain"
+                    },
+                    {
+                        "name":  "Model number",
+                        "lexical_n":  206,
+                        "hybrid_n":  185,
+                        "lexical_top3":  0.8446601941747572,
+                        "hybrid_top3":  0.8,
+                        "interval":  [
+                                         -0.12139073690640224,
+                                         0.03106374579920433
+                                     ],
+                        "status":  "Uncertain"
+                    },
+                    {
+                        "name":  "Numeric specification",
+                        "lexical_n":  567,
+                        "hybrid_n":  570,
+                        "lexical_top3":  0.8253968253968254,
+                        "hybrid_top3":  0.8491228070175438,
+                        "interval":  [
+                                         -0.019269015901399573,
+                                         0.0667070525140345
+                                     ],
+                        "status":  "Uncertain"
+                    },
+                    {
+                        "name":  "Potential misspelling",
+                        "lexical_n":  159,
+                        "hybrid_n":  161,
+                        "lexical_top3":  0.8113207547169812,
+                        "hybrid_top3":  0.8571428571428571,
+                        "interval":  [
+                                         -0.036164588913940754,
+                                         0.1276783007983681
+                                     ],
+                        "status":  "Uncertain"
+                    },
+                    {
+                        "name":  "Short generic",
+                        "lexical_n":  274,
+                        "hybrid_n":  264,
+                        "lexical_top3":  0.8978102189781022,
+                        "hybrid_top3":  0.8825757575757576,
+                        "interval":  [
+                                         -0.06914654732976577,
+                                         0.03810103576817045
+                                     ],
+                        "status":  "Uncertain"
+                    },
+                    {
+                        "name":  "Standard product",
+                        "lexical_n":  373,
+                        "hybrid_n":  392,
+                        "lexical_top3":  0.8927613941018767,
+                        "hybrid_top3":  0.8954081632653061,
+                        "interval":  [
+                                         -0.041254657722499484,
+                                         0.046978172498874156
+                                     ],
+                        "status":  "Uncertain"
+                    }
+                ],
+    "examples":  [
+                     {
+                         "query":  "x hail puzzle album cd",
+                         "lexical_rank":  3,
+                         "hybrid_rank":  6,
+                         "cohort":  "Long-tail descriptive"
+                     },
+                     {
+                         "query":  "manesa sanga",
+                         "lexical_rank":  7,
+                         "hybrid_rank":  1,
+                         "cohort":  "Potential misspelling"
+                     }
+                 ]
+}

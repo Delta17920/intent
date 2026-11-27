@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="62" viewBox="0 0 268 62">
+  <title>INTENT</title>
+  <rect width="268" height="62" rx="8" fill="#17382f"/>
+  <g fill="none" stroke="#a5ddc0" stroke-width="3" stroke-linecap="round">
+    <path d="M22 20h32M22 31h22M22 42h14"/>
+    <path d="m44 42 5 5 10-12"/>
+  </g>
+  <text x="75" y="43" fill="#fff" font-family="system-ui,sans-serif" font-weight="750" font-size="33" letter-spacing="5">INTENT</text>
+</svg>
