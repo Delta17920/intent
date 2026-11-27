@@ -12,6 +12,8 @@ A ranking update can move relevant products up in one query and bury them in ano
 
 The Flagsmith screenshot accompanying this run displayed a rollout banner at 55%. The live results API returned the same probability and interval shown below. Flagsmith’s guide describes the rollout banner at 95%. INTENT uses the observed estimates and its explicit release rule. [Flagsmith analysis guide](https://docs.flagsmith.com/experimentation/analyse-an-experiment) · [Release policy](docs/RELEASE_POLICY.md)
 
+![Flagsmith’s native results for 8,000 INTENT sessions, showing a 55% win probability for Hybrid V2 and a credible interval crossing zero](docs/images/flagsmith-held-out.png)
+
 ![INTENT release decision with 55.4% win probability, a 95% threshold and a credible interval crossing zero](docs/images/release.png)
 
 ### 1. Randomized Flagsmith experiment
