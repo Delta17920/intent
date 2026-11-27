@@ -1,0 +1,352 @@
+{
+  "provider": "Flagsmith",
+  "primary_metric": "Exact product in top three",
+  "experiments": [
+    {
+      "experiment_id": 1435,
+      "environment": "development",
+      "as_of": "2026-11-27T13:40:02.713923Z",
+      "status": "running",
+      "reconciled_primary_counts": {
+        "lexical_v1": {
+          "exposures": 14,
+          "conversions": 14
+        },
+        "hybrid_v2": {
+          "exposures": 10,
+          "conversions": 7
+        }
+      },
+      "metrics": [
+        {
+          "name": "Exact product in top three",
+          "aggregation": "occurrence",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 14,
+              "sum": 14.0,
+              "sum_squares": 14.0
+            },
+            "hybrid_v2": {
+              "n": 10,
+              "sum": 7.0,
+              "sum_squares": 7.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        },
+        {
+          "name": "nDCG at ten",
+          "aggregation": "mean",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 14,
+              "sum": 11.422268968302546,
+              "sum_squares": 9.797512761383244
+            },
+            "hybrid_v2": {
+              "n": 10,
+              "sum": 7.096556356782614,
+              "sum_squares": 5.41008735110624
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        },
+        {
+          "name": "Irrelevant first result",
+          "aggregation": "occurrence",
+          "desired_direction": "decrease",
+          "arms": {
+            "control": {
+              "n": 14,
+              "sum": 2.0,
+              "sum_squares": 2.0
+            },
+            "hybrid_v2": {
+              "n": 10,
+              "sum": 0.0,
+              "sum_squares": 0.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        },
+        {
+          "name": "Exact first result",
+          "aggregation": "occurrence",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 14,
+              "sum": 11.0,
+              "sum_squares": 11.0
+            },
+            "hybrid_v2": {
+              "n": 10,
+              "sum": 6.0,
+              "sum_squares": 6.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        },
+        {
+          "name": "Ranking latency",
+          "aggregation": "mean",
+          "desired_direction": "decrease",
+          "arms": {
+            "control": {
+              "n": 14,
+              "sum": 38.4484,
+              "sum_squares": 136.58256588000003
+            },
+            "hybrid_v2": {
+              "n": 10,
+              "sum": 38.7314,
+              "sum_squares": 230.13910288000005
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        },
+        {
+          "name": "Exact reciprocal rank",
+          "aggregation": "mean",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 14,
+              "sum": 12.333333333333334,
+              "sum_squares": 11.61111111111111
+            },
+            "hybrid_v2": {
+              "n": 10,
+              "sum": 7.25,
+              "sum_squares": 6.4375
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        },
+        {
+          "name": "Search failure",
+          "aggregation": "occurrence",
+          "desired_direction": "decrease",
+          "arms": {
+            "control": {
+              "n": 14,
+              "sum": 0.0,
+              "sum_squares": 0.0
+            },
+            "hybrid_v2": {
+              "n": 10,
+              "sum": 0.0,
+              "sum_squares": 0.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        }
+      ]
+    },
+    {
+      "experiment_id": 1438,
+      "environment": "experiment",
+      "as_of": "2026-11-27T17:52:05.840826Z",
+      "status": "running",
+      "reconciled_primary_counts": {
+        "lexical_v1": {
+          "exposures": 3972,
+          "conversions": 3472
+        },
+        "hybrid_v2": {
+          "exposures": 4028,
+          "conversions": 3525
+        }
+      },
+      "metrics": [
+        {
+          "name": "Exact product in top three",
+          "aggregation": "occurrence",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 3972,
+              "sum": 3472.0,
+              "sum_squares": 3472.0
+            },
+            "hybrid_v2": {
+              "n": 4028,
+              "sum": 3525.0,
+              "sum_squares": 3525.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": {
+              "lift": 0.0011500716184862946,
+              "ci_low": -0.015465154405684788,
+              "ci_high": 0.017765297642657378,
+              "chance_to_win": 0.5539568058069123
+            }
+          }
+        },
+        {
+          "name": "nDCG at ten",
+          "aggregation": "mean",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 3972,
+              "sum": 2815.476148545828,
+              "sum_squares": 2163.67107544856
+            },
+            "hybrid_v2": {
+              "n": 4028,
+              "sum": 2867.0384720744214,
+              "sum_squares": 2220.794116482582
+            }
+          },
+          "inference": {
+            "hybrid_v2": {
+              "lift": 0.004156597660855138,
+              "ci_low": -0.00876590964898457,
+              "ci_high": 0.017079104970694845,
+              "chance_to_win": 0.735794505758958
+            }
+          }
+        },
+        {
+          "name": "Irrelevant first result",
+          "aggregation": "occurrence",
+          "desired_direction": "decrease",
+          "arms": {
+            "control": {
+              "n": 3972,
+              "sum": 384.0,
+              "sum_squares": 384.0
+            },
+            "hybrid_v2": {
+              "n": 4028,
+              "sum": 398.0,
+              "sum_squares": 398.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": {
+              "lift": 0.022048783515392287,
+              "ci_low": -0.11407690254722373,
+              "ci_high": 0.1581744695780083,
+              "chance_to_win": 0.3754462863281438
+            }
+          }
+        },
+        {
+          "name": "Exact first result",
+          "aggregation": "occurrence",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 3972,
+              "sum": 2518.0,
+              "sum_squares": 2518.0
+            },
+            "hybrid_v2": {
+              "n": 4028,
+              "sum": 2606.0,
+              "sum_squares": 2606.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": {
+              "lift": 0.02055981442058095,
+              "ci_low": -0.012965660579586296,
+              "ci_high": 0.054085289420748195,
+              "chance_to_win": 0.885311734332286
+            }
+          }
+        },
+        {
+          "name": "Ranking latency",
+          "aggregation": "mean",
+          "desired_direction": "decrease",
+          "arms": {
+            "control": {
+              "n": 3972,
+              "sum": 11945.793499999978,
+              "sum_squares": 54327.656128649905
+            },
+            "hybrid_v2": {
+              "n": 4028,
+              "sum": 14377.228299999972,
+              "sum_squares": 75864.99057219001
+            }
+          },
+          "inference": {
+            "hybrid_v2": {
+              "lift": 0.1868065757167423,
+              "ci_low": 0.15019245493582473,
+              "ci_high": 0.2234206964976599,
+              "chance_to_win": 0.0
+            }
+          }
+        },
+        {
+          "name": "Exact reciprocal rank",
+          "aggregation": "mean",
+          "desired_direction": "increase",
+          "arms": {
+            "control": {
+              "n": 3972,
+              "sum": 3035.8151177039363,
+              "sum_squares": 2734.818536979597
+            },
+            "hybrid_v2": {
+              "n": 4028,
+              "sum": 3103.6007662544466,
+              "sum_squares": 2814.024406562071
+            }
+          },
+          "inference": {
+            "hybrid_v2": {
+              "lift": 0.00811553914602039,
+              "ci_low": -0.010512462775511959,
+              "ci_high": 0.026743541067552737,
+              "chance_to_win": 0.8034155404337748
+            }
+          }
+        },
+        {
+          "name": "Search failure",
+          "aggregation": "occurrence",
+          "desired_direction": "decrease",
+          "arms": {
+            "control": {
+              "n": 3972,
+              "sum": 0.0,
+              "sum_squares": 0.0
+            },
+            "hybrid_v2": {
+              "n": 4028,
+              "sum": 0.0,
+              "sum_squares": 0.0
+            }
+          },
+          "inference": {
+            "hybrid_v2": null
+          }
+        }
+      ]
+    }
+  ]
+}
